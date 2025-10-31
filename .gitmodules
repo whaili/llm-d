@@ -1,0 +1,12 @@
+[submodule "llm-d-inference-sim"]
+	path = llm-d-inference-sim
+	url = git@github.com:whaili/llm-d-inference-sim.git
+[submodule "llm-d-inference-scheduler"]
+	path = llm-d-inference-scheduler
+	url = git@github.com:whaili/llm-d-inference-scheduler.git
+[submodule "llm-d-kv-cache-manager"]
+	path = llm-d-kv-cache-manager
+	url = git@github.com:whaili/llm-d-kv-cache-manager.git
+[submodule "llm-d-benchmark"]
+	path = llm-d-benchmark
+	url = git@github.com:whaili/llm-d-benchmark.git
